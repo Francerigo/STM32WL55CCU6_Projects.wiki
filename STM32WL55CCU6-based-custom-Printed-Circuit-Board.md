@@ -1,0 +1,1 @@
+This Wiki page describes the designed printed circuit board, used for the prjects developed 
