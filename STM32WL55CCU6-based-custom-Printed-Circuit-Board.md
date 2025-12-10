@@ -1,18 +1,41 @@
-This Wiki page describes the designed printed circuit board, used for the prjects developed in this repository.
-Here blow are reported images about the schematic up to date.
+# Custom STM32WL55CCU6 PCB Design
 
-<img width="900" height="700" alt="Schematic Prints-1" src="https://github.com/user-attachments/assets/23e84a07-23dc-4daf-acaa-62b830b15349" />
+This wiki documents the custom 4-layer printed circuit board designed for the STM32WL55CCU6 LoRaWAN projects in this repository.
 
-<img width="900" height="700" alt="Schematic Prints-2" src="https://github.com/user-attachments/assets/64572825-fc39-4ae3-8cd7-b26438315282" />
+## Schematic Overview
 
-<img width="900" height="700" alt="Schematic Prints-3" src="https://github.com/user-attachments/assets/cba0509a-0252-4239-bccc-94d0100a8ed4" />
+The complete schematics are shown below:
 
-At the following link you find the complete pdf of the schematic
+![Schematic Page 1](https://github.com/user-attachments/assets/23e84a07-23dc-4daf-acaa-62b830b15349)
+![Schematic Page 2](https://github.com/user-attachments/assets/64572825-fc39-4ae3-8cd7-b26438315282)
+![Schematic Page 3](https://github.com/user-attachments/assets/cba0509a-0252-4239-bccc-94d0100a8ed4)
 
-[Schematic Prints.PDF](https://github.com/user-attachments/files/24083442/Schematic.Prints.PDF)
+**[Full Schematic PDF](https://github.com/user-attachments/files/24083442/Schematic.Prints.PDF)**
 
-Here you find also the 3D image
+## 3D Render
 
-<img width="900" height="700" alt="PCB 3D Print-1" src="https://github.com/user-attachments/assets/c2f59232-1022-4286-bd73-7e2f880b3d2b" />
+![PCB 3D Render](https://github.com/user-attachments/assets/c2f59232-1022-4286-bd73-7e2f880b3d2b)
 
+## Key Design Features
 
+| Feature | Specification |
+|---------|---------------|
+| **Layers** | 4-layer PCB with JLCPCB 7628 stackup |
+| ![Stackup](https://github.com/user-attachments/assets/5ab32450-4494-449d-9723-d8c397fa3507) | |
+| **Clocking** | LSE + **TCXO for HSE** (critical for SubGHz operation) |
+| **Power** | LDO regulator (battery/supply up to 5V → 3.3V board supply) |
+| **RF Matching** | ST IPD + BGS12P2L6 RF switch |
+| **Transmission** | **Low Power (LP) mode** (14 dBm max) per STM32WL55CCU6 datasheet |
+| **Dimensions** | Compact design optimized for environmental sensor deployment |
+
+## RF Section Details
+
+**RF Switch Control:**
+- **PC13**: TX/RX switching (single control pin)
+- **PB8**: RF switch power enable (modified from original R3-to-3V3 connection)
+
+## ⚠️ Critical Design Notes
+
+1. **HSE Clocking is Mandatory**: SubGHz radio will **not function** without proper HSE (TCXO/crystal)
+2. **LP Transmission Configuration**: Board optimized for low-power 14 dBm TX
+3. **RF Switch Power**: Originally connected via R3 to 3V3, now controlled by PB8 GPIO for power savings
