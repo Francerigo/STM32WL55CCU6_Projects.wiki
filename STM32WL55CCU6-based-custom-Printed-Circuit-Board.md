@@ -1,7 +1,7 @@
 This Wiki page describes the designed printed circuit board, used for the prjects developed in this repository.
 Here blow are reported images about the schematic up to date.
 
-<img width="800" height="600" alt="Schematic Prints-1" src="https://github.com/user-attachments/assets/23e84a07-23dc-4daf-acaa-62b830b15349" />
+<img width="900" height="700" alt="Schematic Prints-1" src="https://github.com/user-attachments/assets/23e84a07-23dc-4daf-acaa-62b830b15349" />
 
 <img width="619" height="444" alt="Schematic Prints-2" src="https://github.com/user-attachments/assets/64572825-fc39-4ae3-8cd7-b26438315282" />
 
