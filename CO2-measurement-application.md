@@ -39,9 +39,9 @@ Users can interface with the board through **UART2** using:
 
 ---
 
-## COZIR-LP Sensor Commands (UART1, via Board)
+## COZIR-LP Sensor Commands
 
-**All sensor commands are forwarded through UART1 and use `\r\n` termination.**
+**All sensor commands are received through UART2 and forwarded through UART1. They all use `\r\n` termination.**
 
 ### Operating Modes (K Command)
 
