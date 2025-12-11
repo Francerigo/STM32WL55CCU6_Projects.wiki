@@ -68,7 +68,7 @@ The sensor has an **internal digital low-pass filter**. Users can read filtered 
 - Current non-filtered reading: $R_{nf}$
 - Filter parameter: \(d\)
 
-$ R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}}$
+$R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}}$
 
 | Command | Description | Range | Example |
 |---------|-------------|-------|---------|
