@@ -63,12 +63,12 @@ Users can interface with the board through **UART2** using:
 
 The sensor has an **internal digital low-pass filter**. Users can read filtered output and customize the filter parameter.
 
-**Filtered concentration** \(R_f\) is calculated from:
-- Previous filtered reading: \(R_{f_{-1}}\)
-- Current non-filtered reading: \(R_{nf}\)
+**Filtered concentration** $R_f$ is calculated from:
+- Previous filtered reading: $R_{f_{-1}}$
+- Current non-filtered reading: $R_{nf}$
 - Filter parameter: \(d\)
 
-$\[ R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}} \]\$
+$ R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}}$
 
 | Command | Description | Range | Example |
 |---------|-------------|-------|---------|
