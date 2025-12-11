@@ -28,7 +28,7 @@ Users can interface with the board through **UART2** using:
 
 # Complete Command Interface (Board + COZIR-LP Sensor)
 
-## Board Commands (UART2)
+## Project implemented commands
 
 | Command | Description | Example | Response |
 |---------|-------------|---------|----------|
@@ -37,12 +37,9 @@ Users can interface with the board through **UART2** using:
 | `t<seconds>\r\n` | Set **transmission period** (seconds) | `t30` + Enter | `"Periodicity set to 30000 ms"` |
 | `n<number>\r\n` | Set **samples per average** | `n5` + Enter | `"Now you will read 5 data every cycle"` |
 
-<img width="900" height="450" alt="command_table" src="https://github.com/user-attachments/assets/7edcce78-47de-44e6-abe2-8cbbc82cc297" />
-
-
 ---
 
-## COZIR-LP Sensor Commands
+## Preset COZIR-LP Sensor Commands (refer to COZIR-LP 5000 datasheet)
 
 **All sensor commands are received through UART2 and forwarded through UART1. They all use `\r\n` termination.**
 
