@@ -66,7 +66,7 @@ The sensor has an **internal digital low-pass filter**. Users can read filtered 
 **Filtered concentration** $R_f$ is calculated from:
 - Previous filtered reading: $R_{f_{-1}}$
 - Current non-filtered reading: $R_{nf}$
-- Filter parameter: \(d\)
+- Filter parameter: d
 
 $R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}}$
 
