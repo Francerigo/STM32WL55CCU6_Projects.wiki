@@ -52,6 +52,7 @@ n5[Enter]
 | `l\r\n` | Toggle **LoRaWAN ↔ UART** transmission | `l` + Enter | `"Inserted LoRaWAN/UART transmission mode"` |
 | `t<seconds>\r\n` | Set **transmission period** (seconds) | `t30` + Enter | `"Periodicity set to 30000 ms"` |
 | `n<number>\r\n` | Set **samples per average** | `n5` + Enter | `"Now you will read 5 data every cycle"` |
+<img width="1171" height="580" alt="command_table" src="https://github.com/user-attachments/assets/7edcce78-47de-44e6-abe2-8cbbc82cc297" />
 
 **Notes:**
 - Commands are **case-sensitive**
