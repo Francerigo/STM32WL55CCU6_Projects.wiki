@@ -37,6 +37,9 @@ Users can interface with the board through **UART2** using:
 | `t<seconds>\r\n` | Set **transmission period** (seconds) | `t30` + Enter | `"Periodicity set to 30000 ms"` |
 | `n<number>\r\n` | Set **samples per average** | `n5` + Enter | `"Now you will read 5 data every cycle"` |
 
+<img width="900" height="450" alt="command_table" src="https://github.com/user-attachments/assets/7edcce78-47de-44e6-abe2-8cbbc82cc297" />
+
+
 ---
 
 ## COZIR-LP Sensor Commands
@@ -86,44 +89,6 @@ $R_f = \frac{R_{nf}-R_{f_{-1}}}{d}+R_{f_{-1}}$
 | `X <ppm>\r\n` | **Zero in known gas** | `X 1000\r\n` → ` X 33000` |
 | `F <reported> <actual>\r\n` | **Fine tune zero** | `F 410 400\r\n` → ` F 33000` |
 
-### Usage Examples
-
-### Toggle between automatic/manual mode
-c[Enter]
-→ "Inserted manual mode" (or "Inserted automatic mode")
-
-### Toggle LoRaWAN/UART transmission
-l[Enter]
-→ "Inserted LoRaWAN transmission mode" (or "UART mode")
-
-### Set transmission period to 30 seconds
-t30[Enter]
-→ "Periodicity set to 30000 ms"
-
-### Set 5 samples per average
-n5[Enter]
-→ "Now you will read 5 data every cycle"
-
-### Automatic Mode (Default)
-### Board automatically sends: K 2\r\n
-→ K 00002 (sensor polling mode)
-
-### Board requests filtered CO2: Z\r\n
-→ Z 00521 (521 ppm filtered)
-
-
-### Manual Mode
-
-### K 2\r\n → K 00002 (set polling mode)
-### Z\r\n → Z 00521 (filtered CO2 = 521 ppm)
-### z\r\n → z 00523 (raw CO2 = 523 ppm)
-### A 64\r\n → A 00064 (set stronger filter)
-
-## Complete Command Table
-
-<img width="900" height="450" alt="command_table" src="https://github.com/user-attachments/assets/7edcce78-47de-44e6-abe2-8cbbc82cc297" />
-
-Please consider that there are a lot of commands, different from the basic ones reported here, which can be found in t
 
 **Notes:**
 - Commands are **case-sensitive**
